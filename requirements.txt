@@ -1,0 +1,10 @@
+streamlit
+langchain==0.1.17
+langchain-community==0.0.38
+langchain-openai==0.0.8
+langchain-text-splitters==0.0.1
+faiss-cpu
+pypdf
+python-dotenv
+tiktoken
+reportlab
